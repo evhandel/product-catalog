@@ -1,0 +1,14 @@
+.wrapper {
+    width: 52px;
+    height: 52px;
+    border-radius: var(--radius-full);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid transparent;
+    background:
+        linear-gradient(180deg, rgba(35, 35, 35, 0.06) 0%, rgba(35, 35, 35, 0) 50%) padding-box,
+        linear-gradient(0deg, var(--color-bg-surface), var(--color-bg-surface)) padding-box,
+        linear-gradient(180deg, rgba(237, 237, 237, 0.7) 0%, rgba(237, 237, 237, 0) 70%) border-box;
+    box-shadow: var(--shadow-logo);
+}

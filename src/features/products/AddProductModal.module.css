@@ -1,0 +1,31 @@
+.modal :global(.ant-modal-header) {
+    margin-bottom: var(--space-5);
+}
+
+.modal :global(.ant-modal-title) {
+    font-family: var(--font-cairo);
+    font-weight: 700;
+    font-size: 20px;
+    color: var(--color-text-dark);
+}
+
+.form {
+    margin-top: var(--space-2);
+}
+
+.form :global(.ant-form-item-label > label) {
+    font-family: var(--font-cairo);
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--color-text-dark);
+}
+
+.form :global(.ant-input),
+.form :global(.ant-input-number) {
+    border-radius: var(--radius-md);
+    height: 42px;
+}
+
+.form :global(.ant-input-number-input) {
+    height: 42px;
+}
